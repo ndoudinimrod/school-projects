@@ -71,15 +71,13 @@ En tant que **chef de projet**, j'ai piloté les choix techniques et coordonné 
 ## 👥 Rôle
 
 
+| Rôle |    Détail  |
+|--------|-------------|
+| 🎯 Chef de projet | Coordination de ~10 étudiants          |
+| 🏗️ Architecte technique | Choix PHP + SQL → export HTML    |
+|  🚀 Mise en ligne | Déploiement du site final              |
 
-| Rôle | Détail |
-
-|------|--------|
-| 🎯 Chef de projet | Coordination de ~10 étudiants |
-| 🏗️ Architecte technique | Choix PHP + SQL → export HTML |
-| 🚀 Mise en ligne | Déploiement du site final |
----
-
+-----------------------------------------------------
 
 
 ## 🌐 Site en ligne
