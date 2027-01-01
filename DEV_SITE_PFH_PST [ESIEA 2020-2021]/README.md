@@ -8,6 +8,7 @@
 
 ---
 
+![Site](esiea_PST_PFH.png)
 
 
 ## 🇬🇧 Overview
@@ -94,9 +95,9 @@ En tant que **chef de projet**, j'ai piloté les choix techniques et coordonné 
 
 
 
-## 👤 Auteur
+## 👤 Auteurs
 
-
+![Membres](esiea_Membre_PST_PFH.png)
 
 **Nimrod NDOUDI** 
 
